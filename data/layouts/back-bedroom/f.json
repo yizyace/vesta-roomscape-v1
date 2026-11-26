@@ -2,26 +2,26 @@
   "room": "back-bedroom",
   "variant": "f",
   "name": "With rugs: as A as built, with the LOHALS flatweave in the aisle",
-  "updatedAt": "2026-11-26T15:55:55.281Z",
-  "notes": "With rugs: A as built (both desks against the heater, no cabinets, 2026-11-26), with the LOHALS flatweave in the aisle between the desks (x 27-79, y 8-85), 3\" under each desk's front edge. Everything else is A's (see A's notes).",
+  "updatedAt": "2026-11-26T16:03:42.917Z",
+  "notes": "With rugs: A as built (both desks against the heater, no cabinets, his tapes of 2026-11-26), with the LOHALS flatweave in the aisle between the desks (x 27-79, y 12-89), 6\" off the heater's drawn face (F-33). Everything else is A's (see A's notes).",
   "placements": [
     {
       "id": "desk-1",
       "itemId": "other-UPL960-bamboo-80x30",
       "x": 0,
-      "y": 6,
+      "y": 0,
       "rotation": 270,
       "layer": "floor",
-      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall against the heater (x 0-30, y 6-86): its wheels touch the heater, so its top reaches over it a little; drawn from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled"
+      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall (x 0-30, y 0-80): its wheels touch the heater and its top reaches over it to the wall, so the plan draws it from the window wall and the planner says it is on the heater (his word, F-33). The personal run, three 32\" screens, the outer two angled"
     },
     {
       "id": "desk-2",
       "itemId": "other-UPL960-bamboo-60x30",
       "x": 76,
-      "y": 6,
+      "y": 0,
       "rotation": 90,
       "layer": "floor",
-      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall against the heater (x 76-106, y 6-66): its wheels touch the heater; drawn from the heater's drawn face (heater-depth-assumed). The job station"
+      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 0-60), against the heater the same way. The job station"
     },
     {
       "id": "lamp-1",
@@ -30,22 +30,22 @@
       "y": 142,
       "rotation": 0,
       "layer": "floor",
-      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "plant-1",
       "itemId": "ikea-10615244",
-      "x": 1,
-      "y": 117,
+      "x": 10,
+      "y": 143,
       "rotation": 0,
       "layer": "floor",
-      "note": "FEJKA in the bottom-left corner, 1\" below the 80\" desk's end, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "FEJKA beside the lamp, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "lamp-2",
       "itemId": "ikea-40584057",
       "x": 98,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 60\" desk's window end"
@@ -54,7 +54,7 @@
       "id": "lamp-3",
       "itemId": "ikea-40584057",
       "x": 23,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
@@ -62,20 +62,20 @@
     {
       "id": "art-1",
       "itemId": "ikea-40602018",
-      "x": 0,
-      "y": 119,
-      "rotation": 270,
+      "x": 105,
+      "y": 69.5,
+      "rotation": 90,
       "layer": "top",
-      "note": "one PJÄTTERYD canvas on the left wall above the plant and the lamp, below the 80\" desk's end (y 119-141); the other two beside it"
+      "note": "one PJÄTTERYD canvas on the right wall between the 60\" desk's end and the door (y 69.5-91.5); the other two beside it"
     },
     {
       "id": "rug-1",
       "itemId": "ikea-30511288",
       "x": 27,
-      "y": 8,
+      "y": 12,
       "rotation": 0,
       "layer": "rug",
-      "note": "LOHALS flatweave in the aisle (x 27-79, y 8-85), 3\" under each desk's front edge"
+      "note": "LOHALS flatweave in the aisle (x 27-79, y 12-89), 3\" under each desk's front edge, 6\" off the heater's drawn face"
     }
   ],
   "extras": [

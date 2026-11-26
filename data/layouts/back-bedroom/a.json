@@ -2,26 +2,26 @@
   "room": "back-bedroom",
   "variant": "a",
   "name": "Staged, as built: both UPLIFTs against the heater, the 80\" on the left wall, the 60\" on the right, no cabinets, his stool",
-  "updatedAt": "2026-11-26T15:55:54.563Z",
-  "notes": "Staged as built, 2026-11-26: both desks against the heater (Andrew, 2026-11-26: \"the longer desk is gainst the header, same with the other desk, wheels touch the heater, it fits great.\"), no cabinets on the floor or the wall (the drawer units under the desks and in the wardrobe; the BESTÅ, never bought, out), his one stool and no chairs. The arrangement proposed before is l.\ndesk-1 UPLIFT V3 80 x 30 bamboo, left wall, rot 270, x 0-30, y 6-86: against the heater, its wheels touching it, so its top reaches a little over the heater; the plan draws it from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled · fits (F-33 waived for the desks on his word).\ndesk-2 UPLIFT V3 60 x 30 bamboo, right wall, rot 90, x 76-106, y 6-66: against the heater the same way. The job station · fits.\nFree wall: the left wall from the 80\" desk's end to the wardrobe's landing (y 86-116), where he sits on his stool to face the TV; the right wall from the 60\" desk's end to the door's landing (y 66-122, 56\"), the TV's (j, k; F-65).\nlamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's landing; art-1 PJÄTTERYD (top) above them. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner.\nUnder the desks and in the wardrobe (extras): both ALEX 19 5/8 under the 80\", both HELMERs under the 60\", both tall ALEXes in the wardrobe.\nThe way in: the door's landing (x 70-106, y 122-152), west across the wardrobe's, up the 46\" aisle between the desks (F-30). Rugless (F-66). Kid safety (F-21): window stops; the casters locked. Cords and paper stay off the heater, which the desks now touch (F-33).",
+  "updatedAt": "2026-11-26T16:03:42.179Z",
+  "notes": "Staged as built, 2026-11-26, on Andrew's tapes, 2026-11-26: \"from the end of the short desk to the door (when it's open), weonly have 41 inches, the dooritself is 32\" wide\"; \"on the longer desk side, with the wardrobe open, we have about 51 inches. one door is only 23 inches\". Both desks stand against the heater, their wheels touching it and their tops reaching over it, so the plan draws them from the window wall and the planner's two \"on the heater\" notes stand on his word (F-33). No cabinets on the floor or the wall: the drawer units go under the desks and in the wardrobe. His one stool, no chairs (F-62).\ndesk-1 UPLIFT V3 80 x 30 bamboo, left wall, rot 270, x 0-30, y 0-80. desk-2 UPLIFT V3 60 x 30 bamboo, right wall, rot 90, x 76-106, y 0-60.\nFree wall, by his tape: the left wall from the 80\" desk's end to the open wardrobe door, about 51\" (the plan draws 49\": its wardrobe doors open from the wall line), where the gaming TV stands (j, k; F-65); the right wall from the 60\" desk's end to the open room door, 41\", where he sits to play and where the canvas hangs.\nThe room's door: 32\" on the right wall, hinged at its top end, toward the desk (y 101-133, its landing x 70-106). The wardrobe: a 46\" front, two 23\" doors (x 24-70, its landing to y 116), the inside recessed and wider (68\"), about 38\" deep.\nlamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's front. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner; art-1 PJÄTTERYD (top) on the right wall.\nUnder the desks and in the wardrobe (extras): both ALEX 19 5/8 under the 80\", both HELMERs under the 60\", both tall ALEXes in the wardrobe.\nThe way in: from the door's landing west, then up the 46\" aisle between the desks (F-30). Rugless (F-66). Kid safety (F-21): window stops; the casters locked; cords and paper off the heater.",
   "placements": [
     {
       "id": "desk-1",
       "itemId": "other-UPL960-bamboo-80x30",
       "x": 0,
-      "y": 6,
+      "y": 0,
       "rotation": 270,
       "layer": "floor",
-      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall against the heater (x 0-30, y 6-86): its wheels touch the heater, so its top reaches over it a little; drawn from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled"
+      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall (x 0-30, y 0-80): its wheels touch the heater and its top reaches over it to the wall, so the plan draws it from the window wall and the planner says it is on the heater (his word, F-33). The personal run, three 32\" screens, the outer two angled"
     },
     {
       "id": "desk-2",
       "itemId": "other-UPL960-bamboo-60x30",
       "x": 76,
-      "y": 6,
+      "y": 0,
       "rotation": 90,
       "layer": "floor",
-      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall against the heater (x 76-106, y 6-66): its wheels touch the heater; drawn from the heater's drawn face (heater-depth-assumed). The job station"
+      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 0-60), against the heater the same way. The job station"
     },
     {
       "id": "lamp-1",
@@ -30,22 +30,22 @@
       "y": 142,
       "rotation": 0,
       "layer": "floor",
-      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "plant-1",
       "itemId": "ikea-10615244",
-      "x": 1,
-      "y": 117,
+      "x": 10,
+      "y": 143,
       "rotation": 0,
       "layer": "floor",
-      "note": "FEJKA in the bottom-left corner, 1\" below the 80\" desk's end, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "FEJKA beside the lamp, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "lamp-2",
       "itemId": "ikea-40584057",
       "x": 98,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 60\" desk's window end"
@@ -54,7 +54,7 @@
       "id": "lamp-3",
       "itemId": "ikea-40584057",
       "x": 23,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
@@ -62,11 +62,11 @@
     {
       "id": "art-1",
       "itemId": "ikea-40602018",
-      "x": 0,
-      "y": 119,
-      "rotation": 270,
+      "x": 105,
+      "y": 69.5,
+      "rotation": 90,
       "layer": "top",
-      "note": "one PJÄTTERYD canvas on the left wall above the plant and the lamp, below the 80\" desk's end (y 119-141); the other two beside it"
+      "note": "one PJÄTTERYD canvas on the right wall between the 60\" desk's end and the door (y 69.5-91.5); the other two beside it"
     }
   ],
   "extras": [

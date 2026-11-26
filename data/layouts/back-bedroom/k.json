@@ -1,27 +1,27 @@
 {
   "room": "back-bedroom",
   "variant": "k",
-  "name": "Gaming TV: the S85H 55\" against the right wall below the 60\" desk, facing the 80\"; both desks against the heater, no cabinets",
-  "updatedAt": "2026-11-26T15:55:54.804Z",
-  "notes": "Gaming TV, 55\": A as built (both desks against the heater), plus the TV against the right wall on its rolling stand, centered on the 56\" between the 60\" desk's end and the door's landing (F-65).\ntvcart-1 Perlegear PGTVMC05-1 (amazon-B08YN9BW51), floor, rot 90, x 82.86-106, y 79.33-108.67: backed against the right wall, facing the 80\"; clear of the door's 36\" landing (F-31, assumed-position:door); 52.9\" of aisle (F-30). The PS5 and the Switch 2 dock on its tray set low, one surge protector on its pole, one cord to the wall; wheels locked (F-21).\ntv-1 Samsung S85H 55\" (amazon-B0GS2MVMM4), top, rot 90, x 88-97.3, y 69.85-118.15: 3.85\" a side in plan. To play he sits on his stool in front of the free left wall, by the 80\" desk's south end (about x 38, y 94), facing the screen about 57\" away: about about 45 degrees of view (F-37). The TV plate sets from 39.37\" to 59.06\", so any stool height works. Away from the window and the heater (F-33, F-38).\nEverything else is A's (see A's notes). Not bought (F-10).",
+  "name": "Gaming TV: the S85H 55\" against the left wall below the 80\" desk; both desks against the heater, no cabinets",
+  "updatedAt": "2026-11-26T16:03:42.426Z",
+  "notes": "Gaming TV, 55\": A as built, plus the TV against the left wall on its rolling stand, between the 80\" desk's end and the open wardrobe door (F-65; Andrew, 2026-11-26: \"My plan is to have the TV next to the longer desk side of the wall.\"; Andrew's tapes, 2026-11-26: \"from the end of the short desk to the door (when it's open), weonly have 41 inches, the dooritself is 32\" wide\"; \"on the longer desk side, with the wardrobe open, we have about 51 inches. one door is only 23 inches\").\ntvcart-1 Perlegear PGTVMC05-1 (amazon-B08YN9BW51), floor, rot 270, x 0-23.14, y 89.83-119.17: backed against the left wall, facing the room; clear of the wardrobe's front and doors (x 24-70, F-31); the PS5 and the Switch 2 dock on its tray set low, one surge protector on its pole, one cord to the wall; wheels locked (F-21).\ntv-1 Samsung S85H 55\" (amazon-B0GS2MVMM4), top, rot 270, x 9-18.3, y 80.35-128.65: 48.3\" wide in about 51\" of wall by his tape, about 1.3\" a side (0.35\" in the plan, which draws the wardrobe's doors from the wall line). To play he sits on his stool against the right wall, between the 60\" desk's end and the door, about 57\" from the screen: about about 45 degrees of view (F-37). The TV plate sets from 39.37\" to 59.06\", so any stool height works. Away from the window and the heater (F-33, F-38).\nEverything else is A's (see A's notes). Not bought (F-10).",
   "placements": [
     {
       "id": "desk-1",
       "itemId": "other-UPL960-bamboo-80x30",
       "x": 0,
-      "y": 6,
+      "y": 0,
       "rotation": 270,
       "layer": "floor",
-      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall against the heater (x 0-30, y 6-86): its wheels touch the heater, so its top reaches over it a little; drawn from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled"
+      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall (x 0-30, y 0-80): its wheels touch the heater and its top reaches over it to the wall, so the plan draws it from the window wall and the planner says it is on the heater (his word, F-33). The personal run, three 32\" screens, the outer two angled"
     },
     {
       "id": "desk-2",
       "itemId": "other-UPL960-bamboo-60x30",
       "x": 76,
-      "y": 6,
+      "y": 0,
       "rotation": 90,
       "layer": "floor",
-      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall against the heater (x 76-106, y 6-66): its wheels touch the heater; drawn from the heater's drawn face (heater-depth-assumed). The job station"
+      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 0-60), against the heater the same way. The job station"
     },
     {
       "id": "lamp-1",
@@ -30,22 +30,22 @@
       "y": 142,
       "rotation": 0,
       "layer": "floor",
-      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "plant-1",
       "itemId": "ikea-10615244",
-      "x": 1,
-      "y": 117,
+      "x": 10,
+      "y": 143,
       "rotation": 0,
       "layer": "floor",
-      "note": "FEJKA in the bottom-left corner, 1\" below the 80\" desk's end, left of the wardrobe's landing (assumed-position:closet)"
+      "note": "FEJKA beside the lamp, left of the wardrobe's front (assumed-position:closet)"
     },
     {
       "id": "lamp-2",
       "itemId": "ikea-40584057",
       "x": 98,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 60\" desk's window end"
@@ -54,7 +54,7 @@
       "id": "lamp-3",
       "itemId": "ikea-40584057",
       "x": 23,
-      "y": 7,
+      "y": 1,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
@@ -62,29 +62,29 @@
     {
       "id": "art-1",
       "itemId": "ikea-40602018",
-      "x": 0,
-      "y": 119,
-      "rotation": 270,
+      "x": 105,
+      "y": 69.5,
+      "rotation": 90,
       "layer": "top",
-      "note": "one PJÄTTERYD canvas on the left wall above the plant and the lamp, below the 80\" desk's end (y 119-141); the other two beside it"
+      "note": "one PJÄTTERYD canvas on the right wall between the 60\" desk's end and the door (y 69.5-91.5); the other two beside it"
     },
     {
       "id": "tvcart-1",
       "itemId": "amazon-B08YN9BW51",
-      "x": 82.86,
-      "y": 79.33,
-      "rotation": 90,
+      "x": 0,
+      "y": 89.83,
+      "rotation": 270,
       "layer": "floor",
-      "note": "Perlegear PGTVMC05-1 against the right wall, centered on the 56\" between the 60\" desk's end and the door's landing (x 82.86-106, y 79.33-108.67), facing the 80\" desk; 52.9\" of aisle to the 80\" desk's front line (F-30); wheels locked (F-21); the door's position is drawn (assumed-position:door)"
+      "note": "Perlegear PGTVMC05-1 against the left wall below the 80\" desk (x 0-23.14, y 89.83-119.17), facing the room; clear of the wardrobe's front (x 24-70) and its doors; wheels locked (F-21)"
     },
     {
       "id": "tv-1",
       "itemId": "amazon-B0GS2MVMM4",
-      "x": 88,
-      "y": 69.85,
-      "rotation": 90,
+      "x": 9,
+      "y": 80.35,
+      "rotation": 270,
       "layer": "top",
-      "note": "Samsung S85H 55\" on the cart's VESA 300 x 200 plate (y 69.85-118.15), 3.85\" from the 60\" desk's end and 3.85\" from the door's landing in plan; about about 45 degrees of view from his stool at the 80\" desk's south end, about 57\" away (F-37)"
+      "note": "Samsung S85H 55\" on the cart's VESA 300 x 200 plate (y 80.35-128.65): by his tape about 1.3\" a side between the 80\" desk's end and the open wardrobe door (0.35\" in the plan); about about 45 degrees of view from his stool at the right wall, about 57\" away (F-37)"
     }
   ],
   "extras": [
