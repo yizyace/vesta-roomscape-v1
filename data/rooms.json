@@ -348,12 +348,11 @@
         {
           "type": "heater",
           "wall": "top",
-          "anchor": "end",
           "at": 0,
-          "length": 25,
+          "length": 106,
           "depth": 6,
           "measured": [],
-          "note": "'heater' written at the right end of the window wall; length and depth not measured"
+          "note": "runs the whole window wall (Andrew, 2026-11-26: \"the heater runs the entire length\"), where the sketch writes 'heater' at its right end; its depth is not measured, drawn 6\""
         },
         {
           "type": "closet",
