@@ -1,0 +1,35 @@
+{
+  "id": "amazon-B0GS328KP1",
+  "vendor": "amazon",
+  "url": "https://www.amazon.com/dp/B0GS328KP1",
+  "name": "Samsung 48-Inch Class S85H Series, OLED, 4K, Smart TV, 2026 Model",
+  "brand": "Samsung",
+  "category": "tv",
+  "tags": [
+    "office",
+    "tv"
+  ],
+  "rooms": [
+    "back-bedroom"
+  ],
+  "status": "candidate",
+  "price": {
+    "amount": 697.99,
+    "currency": "USD",
+    "asOf": "2026-11-26"
+  },
+  "dimensions": {
+    "w": 42.1,
+    "d": 8.2,
+    "h": 26.9,
+    "raw": "Item Dimensions D x W x H: 8.2\"D x 42.1\"W x 26.9\"H; Item Weight: 29.1 pounds; Item Weight Without Stand: 27.1 pounds; Screen Size: 48 inches; VESA Mount Standard: 300 x 200 mm; Total Number of HDMI Ports: 4; Refresh Rate: 120 hertz; HDR Format Supported: HDR10+; Screen Finish: Glossy; samsung.com spec list for QN48S85HAEXZA: Refresh Rate 120 Hz (VRR Support); HDMI 4; HDMI Maximum Input Rate 4K 120 Hz (for HDMI 1/2/3/4); FreeSync Premium; G-SYNC Yes; Auto Game Mode (ALLM) Yes; HDR 10+ Yes; Anti Reflection Yes; HDMI Audio Return Channel eARC; Wi-Fi 6E; Stand Type Simple Blade Wide; Power Consumption (Typical) 99 W; Power Consumption (Max) 205 W",
+    "source": "Amazon's Product information rows (#prodDetails), read in Chrome 2026-11-26, mapped by letter (D -> d, W -> w, H -> h), on its stand; the gaming rows from samsung.com's spec list for QN48S85HAEXZA, read in Chrome the same day. Neither page gives the size without the stand; on the cart it hangs by VESA 300 x 200"
+  },
+  "images": [],
+  "notes": "THE PICK, 2026-11-26, for the office's gaming TV (F-65), made for him on his word: \"the tv is a for a ps5 (not pro) and switch 2 mostly, I don't even have a PC.\" Every HDMI port takes 4K at 120 Hz with VRR, G-Sync, FreeSync Premium and ALLM (samsung.com), which is all a base PS5 and a Switch 2 send; the LG C6's extras (165 Hz, Dolby Vision) would go unused on them (amazon-B0GRKBGRHW). Not yet bought (F-10). Price: $697.99, -36% from a $1,097.99 list, \"Black Friday Deal\"; sold and shipped by Amazon.com; FREE delivery Saturday, November 28; free refund or replacement until Jan 31, 2027; 4.4 stars (75); 50+ bought in the past month; Amazon's Choice. Amazon's price history (its Alexa for shopping panel): $697.99 to $897.99 over 30 days, $697.99 the lowest of them and the lowest point on its one-year chart (it launched near $1,200 in March). samsung.com the same day: a Black Friday Xbox bundle at $799.99 (was $1,199.99) with an Xbox Nano Controller and two months of Game Pass Ultimate. Its 55\" is $797.99, arriving Dec 2-3: not for this office (F-65; the 55\" screen alone is 47.9\" wide, over the 46\" aisle). Against it: no Dolby Vision (HDR10+ only), 120 Hz at most, Tizen, a 1-year warranty, Samsung's entry OLED (its brightness against the C6 is not measured). Model QN48S85HAEXZA, Graphite Black, 48 Inch selected; ASIN B0GS328KP1. Diagonal: 48\". F-37: 58\" from his stool at 1.2 times the diagonal. No photo: its image URL was not read in this pass. Flags: none. rooms: back-bedroom, from the brief.",
+  "captured": {
+    "date": "2026-11-26",
+    "by": "claude",
+    "method": "chrome"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "amazon-B0GRKBGRHW",
+  "vendor": "amazon",
+  "url": "https://www.amazon.com/dp/B0GRKBGRHW",
+  "name": "LG 48 inch Class OLED evo AI C6 4K Smart TV 2026",
+  "brand": "LG",
+  "category": "tv",
+  "tags": [
+    "office",
+    "tv"
+  ],
+  "rooms": [
+    "back-bedroom"
+  ],
+  "status": "candidate",
+  "price": {
+    "amount": 999.99,
+    "currency": "USD",
+    "asOf": "2026-11-26"
+  },
+  "dimensions": {
+    "w": 42.2,
+    "d": 9.1,
+    "h": 26.6,
+    "raw": "Item Dimensions D x W x H: 9.1\"D x 42.2\"W x 26.6\"H; Item Weight: 36.8 pounds; Item Weight Without Stand: 32.8 pounds; Base Width: 18.5 inches; Screen Size: 48 inches; VESA Mount Standard: 300 x 200 mm; Total Number of HDMI Ports: 4; Refresh Rate: 120; Response Time: 0.1 milliseconds; Additional Features: Brightness Booster, ... 120Hz Refresh Rate, VRR up to 165Hz, NVIDIA G-SYNC Compatible, AMD FreeSync Compatible, 0.1ms Response Time, Game Optimizer, webOS 26; DIMENSIONS bullet: TV Dimensions with Stand (WxHxD) 42.2 inches x 26.6 inches x 9.1 inches; TV Dimensions without Stand (WxHxD) 42.2 inches x 24.4 inches x 1.8 inches",
+    "source": "Amazon's Product information rows and the DIMENSIONS bullet, read in Chrome 2026-11-26, mapped by letter (D -> d, W -> w, H -> h), on its stand; without the stand 42.2 x 24.4 x 1.8\""
+  },
+  "images": [],
+  "notes": "Andrew's own find (2026-11-26: \"I'm thinking of the Lg C6 on amazon (use browser), it seems to be on sale for $1k\"; it was in his Saved for later), not the pick: he games on a PS5 (not Pro) and a Switch 2 and has no PC, so its 165 Hz goes unused, and neither console sends Dolby Vision in games; the Samsung S85H (amazon-B0GS328KP1) does what he will use for $302 less. Price: $999.99, -38% from a $1,599.99 list; sold and shipped by Amazon.com; FREE delivery Saturday, November 28; free refund or replacement until Jan 31, 2027; 4.2 stars (191); Amazon's Choice. Amazon's price history (its Alexa for shopping panel): $949.99 to $1,099.99 over 30 days, so $999.99 is not its low; it launched near $1,600 and has sat near $1,000 since about September; \"Same low price as other stores\", which ranged $999.99 to $1,099.99. Other sizes on the page: 42\" $899.99, 55\" $999.99, 65\" $1,349.99, 77\" $1,999.99, 83\" $3,299.99. The model row was not read on this page; the 48\" C6 is OLED48C6PUA on other listings. ASIN B0GRKBGRHW, 48 inches selected. Diagonal: 48\". No photo: its image URL was not read in this pass. Flags: none. rooms: back-bedroom, from the brief.",
+  "captured": {
+    "date": "2026-11-26",
+    "by": "claude",
+    "method": "chrome"
+  }
+}

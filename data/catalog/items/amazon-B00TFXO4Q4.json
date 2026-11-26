@@ -1,0 +1,41 @@
+{
+  "id": "amazon-B00TFXO4Q4",
+  "vendor": "amazon",
+  "url": "https://www.amazon.com/dp/B00TFXO4Q4",
+  "name": "VIVO Mobile TV Cart with Laptop DVD Shelf, 32\"-83\" Screens, Holds 110 lbs",
+  "brand": "VIVO",
+  "category": "tv-stand",
+  "tags": [
+    "office",
+    "tv",
+    "needs-assembly"
+  ],
+  "rooms": [
+    "back-bedroom"
+  ],
+  "status": "candidate",
+  "price": {
+    "amount": 84.99,
+    "currency": "USD",
+    "asOf": "2026-11-26"
+  },
+  "dimensions": {
+    "w": 35.3,
+    "d": 26,
+    "raw": "Mobile Trolley Cart: The 35.3” x 26” base features 4 locking casters; Cart features +15° to -15° screen tilt; The maximum screen height from the floor to center bracket is 59.5”; Utility Shelf: Allows convenient storage for DVD players, streaming devices, and more (holds up to 10 lbs); Supports 32\" to 83\" screens weighing up to 110 lbs with VESA 75x75, 100x100, 200x100, 200x200, 300x200, 300x300, 400x200, 400x300, 400x400, or 600x400mm; Item Weight: 34.6 pounds; Mfr Part Number: STAND-TV03E; Maximum Tilt Angle: 15 degrees",
+    "source": "the feature bullets and Product information rows, read in Chrome 2026-11-26, the 32\" to 83\" screen size and the Standard style selected: the base's 35.3\" is w and its 26\" d; the page gives no overall height, so no h"
+  },
+  "images": [
+    {
+      "file": "amazon-B00TFXO4Q4-1.jpg",
+      "sourceUrl": "https://m.media-amazon.com/images/I/71ck68mLCPL._AC_SL1500_.jpg",
+      "caption": "main"
+    }
+  ],
+  "notes": "Not the pick, 2026-11-26; it was in his Saved for later before this brief. Against it: its shelf is a laptop/DVD shelf rated 10 lb at mid-height, and a launch-model PS5 weighs about 10 lb on its own (general knowledge, not read on a page) before the Switch 2 dock; 26\" deep, tight sideways through a door (the doors are unmeasured, drawn 30\"). For it: the widest base read (35.3 x 26\"), four locking casters, +15 to -15 degree tilt, 4.7 stars (11,402), $38.49 less than the pick (amazon-B08YN9BW51). Price: $84.99, -15% from a $99.99 list; Shipper / Seller: VIVO; FREE delivery Saturday, November 28; 3-year warranty; #8 in AV Carts & Stands. The chooser's other sizes: 13\" to 60\" screen $69.99, 55\" to 100\" screen $144.49; Style Standard or Tall. Flags: none. rooms: back-bedroom, from the brief.",
+  "captured": {
+    "date": "2026-11-26",
+    "by": "claude",
+    "method": "chrome"
+  }
+}

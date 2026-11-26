@@ -1,0 +1,41 @@
+{
+  "id": "amazon-B083Q34LQC",
+  "vendor": "amazon",
+  "url": "https://www.amazon.com/dp/B083Q34LQC",
+  "name": "Perlegear Mobile TV Stand with Power Outlet for 32-75 inch TVs to 110 lbs",
+  "brand": "Perlegear",
+  "category": "tv-stand",
+  "tags": [
+    "office",
+    "tv",
+    "needs-assembly"
+  ],
+  "rooms": [
+    "back-bedroom"
+  ],
+  "status": "candidate",
+  "price": {
+    "amount": 104.48,
+    "currency": "USD",
+    "asOf": "2026-11-26"
+  },
+  "dimensions": {
+    "w": 21.65,
+    "d": 17.32,
+    "raw": "The mobile TV stand is constructed with a 21.65″ x 17.32″ HDF base and heavy-duty steel column to support up to 110 lbs; built-in power outlet with 2 USB ports (5V/2A), 3 AC outlets (120V/12A), and a 6.5 ft power cord; VESA mounting patterns 100x100 to 600x400mm; 18 Levels of Height Adjustment: 3 TV bracket heights, 3 pillar heights, and 2 TV plate heights; The 15.75″ x 10.24″ media shelf can be installed in 3 different height positions with a weight capacity of 22 lbs; a swivel range of 30° left or right and 5° upward tilt, downward -10° tilt; Item Weight: 26.9 pounds; Model Number: PGTVMC17",
+    "source": "the feature bullets and Product information rows, read in Chrome 2026-11-26: the base's 21.65\" taken as w (the front) and 17.32\" as d, since the page gives no orientation; no heights in inches on the page, so no h"
+  },
+  "images": [
+    {
+      "file": "amazon-B083Q34LQC-1.jpg",
+      "sourceUrl": "https://m.media-amazon.com/images/I/61W6u9gubnL._AC_SL1500_.jpg",
+      "caption": "main"
+    }
+  ],
+  "notes": "Not the pick, 2026-11-26: it builds in his one-plug idea (3 AC outlets and 2 USB on the cart, one 6.5 ft cord to the wall), but its base is the smallest read, 21.65 x 17.32\" HDF, under a 42\" TV with a 4-year-old in the apartment (F-21), and the page doesn't say the outlets are surge-protected. Its media shelf, 15.75 x 10.24\" at 22 lb, would take the PS5 and the dock. Price: $104.48, -30% from a $149.99 list; Sold by Bestergo Direct; FREE delivery Saturday, November 28; 4.5 stars (1,372); 5-year warranty. Flags: none. rooms: back-bedroom, from the brief.",
+  "captured": {
+    "date": "2026-11-26",
+    "by": "claude",
+    "method": "chrome"
+  }
+}
