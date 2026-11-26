@@ -1,9 +1,9 @@
 {
   "room": "back-bedroom",
   "variant": "j",
-  "name": "Gaming TV: the S85H 48\" on its rolling stand, parked beside the 80\" desk at the window end; A as built",
-  "updatedAt": "2026-11-26T15:47:00.138Z",
-  "notes": "Gaming TV, 48\": A as built, plus the TV on its rolling stand parked beside the 80\" desk (F-65; Andrew, 2026-11-26: \"My plan is to have the TV next to the longer desk side of the wall.\").\ntvcart-1 Perlegear PGTVMC05-1 (amazon-B08YN9BW51), floor, rot 0, x 7.33-36.67, y 12-35.14: the window-end corner, 0.9\" from the 80\" desk's end; its back 6\" off the heater's drawn face (F-33, heater-depth-assumed); in front of the window and taller than the sill (F-38: under-window, sill-unmeasured, assumed-position:window), accepted in F-65 since it rolls. It leaves 39.3\" to the 60\" desk (F-30). The PS5 and the Switch 2 dock on its 20 lb tray set low (F-21), one surge protector on its pole and one cord to the wall. Wheels locked when parked.\ntv-1 Samsung S85H 48\" (amazon-B0GS328KP1), top, rot 0, x 0.95-43.05, y 18-26.2: on the cart's VESA 300 x 200 plate, which sets anywhere from 39.37\" to 59.06\" off the floor in 11 steps, so the screen meets his eyes at any stool height; screen facing the door, the window behind it. For a session it rolls about two feet into the aisle, square to his stool about 57\" back: about 40 degrees of view (F-37).\nEverything else is A's (see A's notes). Not bought (F-10).",
+  "name": "Gaming TV: the S85H 48\" against the right wall below the 60\" desk, facing the 80\"; A as built, no cabinets",
+  "updatedAt": "2026-11-26T15:52:55.324Z",
+  "notes": "Gaming TV, 48\": A as built, plus the TV against the right wall on its rolling stand, in the 50\" between the 60\" desk and the door, where the cabinets were (Andrew, 2026-11-26: \"i want the the tv against the wall, priorite that over cabinetry, i.e. cabinets could fit under the desk, so just remove cabinets entirely. Try the 55\"\"; F-65).\ntvcart-1 Perlegear PGTVMC05-1 (amazon-B08YN9BW51), floor, rot 90, x 82.86-106, y 82.33-111.67: backed against the right wall, facing the 80\" desk; 10.3\" below the 60\" desk's end and 10.3\" above the door's 36\" landing (F-31; the door's position is drawn from the sketch, assumed-position:door); 52.9\" of aisle to the 80\" desk's front (F-30). Away from the window and the heater now (F-33, F-38 no longer bent). The PS5 and the Switch 2 dock on its 20 lb tray set low, one surge protector on its pole, one cord to the wall; wheels locked (F-21).\ntv-1 Samsung S85H 48\" (amazon-B0GS328KP1), top, rot 90, x 88-96.2, y 75.95-118.05: on the cart's VESA 300 x 200 plate (39.37\" to 59.06\" off the floor, so any stool height works), 3.95\" from the desk's end and 3.95\" from the door's opening in plan. To play he turns around on his stool at the 80\" desk: the screen is about 55\" to 60\" away, about 38 to 42 degrees of view (F-37). The window is to the screen's side, not behind the viewer.\nEverything else is A's (see A's notes). Not bought (F-10).",
   "placements": [
     {
       "id": "desk-1",
@@ -22,24 +22,6 @@
       "rotation": 90,
       "layer": "floor",
       "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 12-72): the job station, the laptop on the ELLOVEN beside one 32\" monitor; F-33 6\" from the heater's drawn face (heater-depth-assumed)"
-    },
-    {
-      "id": "storage-3",
-      "itemId": "ikea-69582680",
-      "x": 83.125,
-      "y": 73,
-      "rotation": 90,
-      "layer": "floor",
-      "note": "ALEX 14 1/8x29 7/8 on casters, right wall below the 60\" desk (x 83.1-106, y 73-87.1), drawers to the aisle; F-32 53.1\" clear to the 80\" desk; anchored to the right wall (F-21, anchor-required)"
-    },
-    {
-      "id": "storage-4",
-      "itemId": "ikea-00619902",
-      "x": 88.625,
-      "y": 88,
-      "rotation": 90,
-      "layer": "floor",
-      "note": "HELMER on casters, right wall below the ALEX (x 88.6-106, y 88-99), drawers to the aisle; F-32 58.6\" clear; 23\" above the door's landing (assumed-position:door)"
     },
     {
       "id": "lamp-1",
@@ -78,47 +60,38 @@
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
     },
     {
-      "id": "storage-2",
-      "itemId": "ikea-79047429",
-      "x": 89.5,
-      "y": 18.375,
-      "rotation": 90,
-      "layer": "top",
-      "note": "BESTÅ cabinet hung above the 60\" desk on the right wall, centered on it (y 18.4-65.6), underside about 75\" up, two suspension rails into studs (F-63)"
-    },
-    {
       "id": "art-1",
       "itemId": "ikea-40602018",
-      "x": 105,
-      "y": 75,
-      "rotation": 90,
+      "x": 0,
+      "y": 119,
+      "rotation": 270,
       "layer": "top",
-      "note": "one PJÄTTERYD canvas on the right wall over the ALEX and the HELMER (y 75-97); the other two over the plant"
+      "note": "one PJÄTTERYD canvas on the left wall above the plant and the lamp, below the 80\" desk's end (y 119-141); the other two beside it"
     },
     {
       "id": "tvcart-1",
       "itemId": "amazon-B08YN9BW51",
-      "x": 7.33,
-      "y": 12,
-      "rotation": 0,
+      "x": 82.86,
+      "y": 82.33,
+      "rotation": 90,
       "layer": "floor",
-      "note": "Perlegear PGTVMC05-1, parked in the window-end corner beside the 80\" desk (x 7.33-36.67, y 12-35.14), 0.9\" from the desk's end; its back 6\" off the heater's drawn face (F-33, heater-depth-assumed); in front of the window and taller than its sill (F-38: under-window, sill-unmeasured, assumed-position:window; accepted in F-65); 39.3\" to the 60\" desk (F-30); wheels locked when parked (F-21)"
+      "note": "Perlegear PGTVMC05-1 against the right wall below the 60\" desk (x 82.86-106, y 82.33-111.67), facing the 80\" desk; 10.3\" below the desk's end and 10.3\" above the door's landing (assumed-position:door); 52.9\" of aisle to the 80\" desk (F-30); wheels locked (F-21)"
     },
     {
       "id": "tv-1",
       "itemId": "amazon-B0GS328KP1",
-      "x": 0.95,
-      "y": 18,
-      "rotation": 0,
+      "x": 88,
+      "y": 75.95,
+      "rotation": 90,
       "layer": "top",
-      "note": "Samsung S85H 48\" on the cart's VESA 300 x 200 plate (x 0.95-43.05), screen facing the door, the window behind it; For a session it rolls about two feet into the aisle, square to his stool about 57\" back: about 40 degrees of view (F-37)."
+      "note": "Samsung S85H 48\" on the cart's VESA 300 x 200 plate, against the right wall facing the 80\" desk (y 75.95-118.05): 3.95\" from the 60\" desk's end and 3.95\" from the door's opening in plan (assumed-position:door); about 38 to 42 degrees of view from his stool turned around at the 80\" desk, about 55\" to 60\" away (F-37)"
     }
   ],
   "extras": [
     {
       "itemId": "amazon-B0CR5VT3KZ",
       "qty": 1,
-      "note": "LAMIT Taupe light-filtering, one pack (2 x 52\" panels, 1.49x the 70\" rod already in place), 54\" long on grommets: they end at the sill (F-43, F-33); ordered 2026-11-08"
+      "note": "LAMIT Taupe light-filtering, one pack (2 x 52\" panels, 1.49x the 70\" rod already in place)"
     },
     {
       "itemId": "ikea-50474770",
@@ -126,24 +99,19 @@
       "note": "ELLOVEN stand with drawer on the 60\" job desk: raises the job laptop beside the 32\" monitor"
     },
     {
-      "itemId": "ikea-70488318",
-      "qty": 2,
-      "note": "BESTÅ suspension rails for the hung cabinet, fixed into studs"
-    },
-    {
       "itemId": "ikea-09582664",
       "qty": 2,
-      "note": "ALEX 14 1/8x19 5/8 on casters, both: under the 80\" desk on the left wall, at 19 5/8\" they stay under at every height"
+      "note": "ALEX 14 1/8x19 5/8 on casters, both under the 80\" desk: at 19 5/8\" they stay under at every height"
     },
     {
       "itemId": "ikea-00619902",
-      "qty": 1,
-      "note": "the other HELMER: under the 60\" desk (it stays under while the top is above about 27\")"
+      "qty": 2,
+      "note": "HELMER on casters, both under the 60\" desk: at 25 5/8\" they stay under while its top is above about 27\""
     },
     {
       "itemId": "ikea-69582680",
-      "qty": 1,
-      "note": "the other tall ALEX: in the wardrobe, beside the KALLAX on its back wall (58\" of its 68\")"
+      "qty": 2,
+      "note": "ALEX 14 1/8x29 7/8 on casters, both in the wardrobe (28 1/4\" of its 68\"), too tall to go under a desk at sitting height"
     }
   ]
 }

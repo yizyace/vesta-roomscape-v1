@@ -1,9 +1,9 @@
 {
   "room": "back-bedroom",
   "variant": "a",
-  "name": "Staged, as built: the 80\" UPLIFT on the left wall, the 60\" on the right with his IKEA storage below it and in the wardrobe, his stool, no chairs",
-  "updatedAt": "2026-11-26T15:46:59.893Z",
-  "notes": "Staged as built, 2026-11-26 (Andrew: \"The long desk is on the opposite side, the shorter one switch.\"; \"Remove all chairs in the room, I am going with jsut the one stool.\"; \"shelfing units will be in the closet + on the side of the wall with the shorter desk.\"; \"all of them can roll around / fit around under / in closet\"). The proposal staged from 2026-11-16 is l. No chairs: one stool with no back, his, not in the catalog (F-62). The chair bed, never bought, is out: its wall is the shelving's now, so the guest's bedding went with it.\ndesk-1 UPLIFT V3 80 x 30 bamboo (other-UPL960-bamboo-80x30), left wall, rot 270, x 0-30, y 36-116: the personal run, three 32\" screens on their stands, the outer two angled. F-31: its south end on the wardrobe landing's line (assumed-position:closet). F-35: 46\" in front of it at the 60\" desk (y 36-72) and 53.1\" at the shelving · fits.\ndesk-2 UPLIFT V3 60 x 30 bamboo (other-UPL960-bamboo-60x30), right wall, rot 90, x 76-106, y 12-72: the job station, the laptop on the ELLOVEN beside one 32\" monitor. F-33: 6\" from the heater's drawn face; the heater runs the whole window wall (Andrew, 2026-11-26; heater-depth-assumed) · fits.\nstorage-3 ALEX 14 1/8x29 7/8 on casters, right wall below the 60\" desk, rot 90, x 83.1-106, y 73-87.1, drawers to the aisle: F-32 53.1\" clear; anchored (F-21, anchor-required). storage-4 HELMER on casters, x 88.6-106, y 88-99: F-32 58.6\" clear; 23\" above the door's landing (assumed-position:door). Both roll, like everything here.\nUnder the desks and in the wardrobe (extras, not drawn): the two ALEX 14 1/8x19 5/8 under the 80\", the other HELMER under the 60\", the other tall ALEX in the wardrobe beside the KALLAX.\nstorage-2 BESTÅ shelf unit with doors (top): hung above the 60\" desk, centered (y 18.4-65.6), underside about 75\" up, clear of the monitor at the desk's full height. art-1 PJÄTTERYD (top): over the ALEX and the HELMER on the right wall. lamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's landing. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner.\nThe way in from the door: its landing (x 70-106, y 122-152), west across the wardrobe's landing, then up the 46\" aisle between the desks (F-30). The window-end corner beside the 80\" desk (x 0-30, y 12-36) is free: the gaming TV parks there (j, k; F-65).\nRugless (F-66): the bamboo chair mats went with the chairs. Kid safety (F-21): window stops on the window (the sill is unmeasured, F-38); the desks' and the drawer units' casters locked once placed; the ALEX anchored.",
+  "name": "Staged, as built: the 80\" UPLIFT on the left wall, the 60\" on the right, no cabinets (drawers under the desks and in the wardrobe), his stool",
+  "updatedAt": "2026-11-26T15:52:54.834Z",
+  "notes": "Staged as built, 2026-11-26, with no cabinets on the floor or the wall (Andrew, 2026-11-26: \"i want the the tv against the wall, priorite that over cabinetry, i.e. cabinets could fit under the desk, so just remove cabinets entirely. Try the 55\"\"). The drawer units from the Dec 1 IKEA truck go under the desks and in the wardrobe (extras); the BESTÅ wall cabinet, never bought, is out with its rails. The right wall below the 60\" desk is kept for the gaming TV (j, k; F-65). The arrangement before this is l.\ndesk-1 UPLIFT V3 80 x 30 bamboo, left wall, rot 270, x 0-30, y 36-116: the personal run, three 32\" screens, the outer two angled; F-31 its south end on the wardrobe landing's line (assumed-position:closet) · fits.\ndesk-2 UPLIFT V3 60 x 30 bamboo, right wall, rot 90, x 76-106, y 12-72: the job station; F-33 6\" from the heater's drawn face, the heater along the whole window wall (heater-depth-assumed) · fits.\nlamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's landing; art-1 PJÄTTERYD (top) above them on the left wall. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner.\nUnder the desks and in the wardrobe (extras): both ALEX 19 5/8 under the 80\", both HELMERs under the 60\", both tall ALEXes in the wardrobe.\nThe way in: the door's landing (x 70-106, y 122-152), west across the wardrobe's, up the 46\" aisle between the desks (F-30). His one stool, no chairs (F-62). Rugless (F-66). Kid safety (F-21): window stops; the casters locked.",
   "placements": [
     {
       "id": "desk-1",
@@ -22,24 +22,6 @@
       "rotation": 90,
       "layer": "floor",
       "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 12-72): the job station, the laptop on the ELLOVEN beside one 32\" monitor; F-33 6\" from the heater's drawn face (heater-depth-assumed)"
-    },
-    {
-      "id": "storage-3",
-      "itemId": "ikea-69582680",
-      "x": 83.125,
-      "y": 73,
-      "rotation": 90,
-      "layer": "floor",
-      "note": "ALEX 14 1/8x29 7/8 on casters, right wall below the 60\" desk (x 83.1-106, y 73-87.1), drawers to the aisle; F-32 53.1\" clear to the 80\" desk; anchored to the right wall (F-21, anchor-required)"
-    },
-    {
-      "id": "storage-4",
-      "itemId": "ikea-00619902",
-      "x": 88.625,
-      "y": 88,
-      "rotation": 90,
-      "layer": "floor",
-      "note": "HELMER on casters, right wall below the ALEX (x 88.6-106, y 88-99), drawers to the aisle; F-32 58.6\" clear; 23\" above the door's landing (assumed-position:door)"
     },
     {
       "id": "lamp-1",
@@ -78,29 +60,20 @@
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
     },
     {
-      "id": "storage-2",
-      "itemId": "ikea-79047429",
-      "x": 89.5,
-      "y": 18.375,
-      "rotation": 90,
-      "layer": "top",
-      "note": "BESTÅ cabinet hung above the 60\" desk on the right wall, centered on it (y 18.4-65.6), underside about 75\" up, two suspension rails into studs (F-63)"
-    },
-    {
       "id": "art-1",
       "itemId": "ikea-40602018",
-      "x": 105,
-      "y": 75,
-      "rotation": 90,
+      "x": 0,
+      "y": 119,
+      "rotation": 270,
       "layer": "top",
-      "note": "one PJÄTTERYD canvas on the right wall over the ALEX and the HELMER (y 75-97); the other two over the plant"
+      "note": "one PJÄTTERYD canvas on the left wall above the plant and the lamp, below the 80\" desk's end (y 119-141); the other two beside it"
     }
   ],
   "extras": [
     {
       "itemId": "amazon-B0CR5VT3KZ",
       "qty": 1,
-      "note": "LAMIT Taupe light-filtering, one pack (2 x 52\" panels, 1.49x the 70\" rod already in place), 54\" long on grommets: they end at the sill (F-43, F-33); ordered 2026-11-08"
+      "note": "LAMIT Taupe light-filtering, one pack (2 x 52\" panels, 1.49x the 70\" rod already in place)"
     },
     {
       "itemId": "ikea-50474770",
@@ -108,24 +81,19 @@
       "note": "ELLOVEN stand with drawer on the 60\" job desk: raises the job laptop beside the 32\" monitor"
     },
     {
-      "itemId": "ikea-70488318",
-      "qty": 2,
-      "note": "BESTÅ suspension rails for the hung cabinet, fixed into studs"
-    },
-    {
       "itemId": "ikea-09582664",
       "qty": 2,
-      "note": "ALEX 14 1/8x19 5/8 on casters, both: under the 80\" desk on the left wall, at 19 5/8\" they stay under at every height"
+      "note": "ALEX 14 1/8x19 5/8 on casters, both under the 80\" desk: at 19 5/8\" they stay under at every height"
     },
     {
       "itemId": "ikea-00619902",
-      "qty": 1,
-      "note": "the other HELMER: under the 60\" desk (it stays under while the top is above about 27\")"
+      "qty": 2,
+      "note": "HELMER on casters, both under the 60\" desk: at 25 5/8\" they stay under while its top is above about 27\""
     },
     {
       "itemId": "ikea-69582680",
-      "qty": 1,
-      "note": "the other tall ALEX: in the wardrobe, beside the KALLAX on its back wall (58\" of its 68\")"
+      "qty": 2,
+      "note": "ALEX 14 1/8x29 7/8 on casters, both in the wardrobe (28 1/4\" of its 68\"), too tall to go under a desk at sitting height"
     }
   ]
 }
