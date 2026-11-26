@@ -2,26 +2,26 @@
   "room": "back-bedroom",
   "variant": "f",
   "name": "With rugs: as A as built, with the LOHALS flatweave in the aisle",
-  "updatedAt": "2026-11-26T15:52:55.563Z",
-  "notes": "With rugs: A as built (no cabinets on the floor or the wall, 2026-11-26), with the LOHALS flatweave in the aisle between the desks (x 27-79, y 20-97), 3\" under each desk's front edge. Everything else is A's (see A's notes).",
+  "updatedAt": "2026-11-26T15:55:55.281Z",
+  "notes": "With rugs: A as built (both desks against the heater, no cabinets, 2026-11-26), with the LOHALS flatweave in the aisle between the desks (x 27-79, y 8-85), 3\" under each desk's front edge. Everything else is A's (see A's notes).",
   "placements": [
     {
       "id": "desk-1",
       "itemId": "other-UPL960-bamboo-80x30",
       "x": 0,
-      "y": 36,
+      "y": 6,
       "rotation": 270,
       "layer": "floor",
-      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall (x 0-30, y 36-116): the personal run, three 32\" screens, the outer two angled (Andrew, 2026-11-26: it fits them \"just right\"); its south end on the wardrobe landing's line (assumed-position:closet)"
+      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall against the heater (x 0-30, y 6-86): its wheels touch the heater, so its top reaches over it a little; drawn from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled"
     },
     {
       "id": "desk-2",
       "itemId": "other-UPL960-bamboo-60x30",
       "x": 76,
-      "y": 12,
+      "y": 6,
       "rotation": 90,
       "layer": "floor",
-      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 12-72): the job station, the laptop on the ELLOVEN beside one 32\" monitor; F-33 6\" from the heater's drawn face (heater-depth-assumed)"
+      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall against the heater (x 76-106, y 6-66): its wheels touch the heater; drawn from the heater's drawn face (heater-depth-assumed). The job station"
     },
     {
       "id": "lamp-1",
@@ -45,7 +45,7 @@
       "id": "lamp-2",
       "itemId": "ikea-40584057",
       "x": 98,
-      "y": 13,
+      "y": 7,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 60\" desk's window end"
@@ -54,7 +54,7 @@
       "id": "lamp-3",
       "itemId": "ikea-40584057",
       "x": 23,
-      "y": 37,
+      "y": 7,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
@@ -72,10 +72,10 @@
       "id": "rug-1",
       "itemId": "ikea-30511288",
       "x": 27,
-      "y": 20,
+      "y": 8,
       "rotation": 0,
       "layer": "rug",
-      "note": "LOHALS flatweave in the aisle (x 27-79, y 20-97), 3\" under each desk's front edge"
+      "note": "LOHALS flatweave in the aisle (x 27-79, y 8-85), 3\" under each desk's front edge"
     }
   ],
   "extras": [

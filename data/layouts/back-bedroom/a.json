@@ -1,27 +1,27 @@
 {
   "room": "back-bedroom",
   "variant": "a",
-  "name": "Staged, as built: the 80\" UPLIFT on the left wall, the 60\" on the right, no cabinets (drawers under the desks and in the wardrobe), his stool",
-  "updatedAt": "2026-11-26T15:52:54.834Z",
-  "notes": "Staged as built, 2026-11-26, with no cabinets on the floor or the wall (Andrew, 2026-11-26: \"i want the the tv against the wall, priorite that over cabinetry, i.e. cabinets could fit under the desk, so just remove cabinets entirely. Try the 55\"\"). The drawer units from the Dec 1 IKEA truck go under the desks and in the wardrobe (extras); the BESTÅ wall cabinet, never bought, is out with its rails. The right wall below the 60\" desk is kept for the gaming TV (j, k; F-65). The arrangement before this is l.\ndesk-1 UPLIFT V3 80 x 30 bamboo, left wall, rot 270, x 0-30, y 36-116: the personal run, three 32\" screens, the outer two angled; F-31 its south end on the wardrobe landing's line (assumed-position:closet) · fits.\ndesk-2 UPLIFT V3 60 x 30 bamboo, right wall, rot 90, x 76-106, y 12-72: the job station; F-33 6\" from the heater's drawn face, the heater along the whole window wall (heater-depth-assumed) · fits.\nlamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's landing; art-1 PJÄTTERYD (top) above them on the left wall. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner.\nUnder the desks and in the wardrobe (extras): both ALEX 19 5/8 under the 80\", both HELMERs under the 60\", both tall ALEXes in the wardrobe.\nThe way in: the door's landing (x 70-106, y 122-152), west across the wardrobe's, up the 46\" aisle between the desks (F-30). His one stool, no chairs (F-62). Rugless (F-66). Kid safety (F-21): window stops; the casters locked.",
+  "name": "Staged, as built: both UPLIFTs against the heater, the 80\" on the left wall, the 60\" on the right, no cabinets, his stool",
+  "updatedAt": "2026-11-26T15:55:54.563Z",
+  "notes": "Staged as built, 2026-11-26: both desks against the heater (Andrew, 2026-11-26: \"the longer desk is gainst the header, same with the other desk, wheels touch the heater, it fits great.\"), no cabinets on the floor or the wall (the drawer units under the desks and in the wardrobe; the BESTÅ, never bought, out), his one stool and no chairs. The arrangement proposed before is l.\ndesk-1 UPLIFT V3 80 x 30 bamboo, left wall, rot 270, x 0-30, y 6-86: against the heater, its wheels touching it, so its top reaches a little over the heater; the plan draws it from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled · fits (F-33 waived for the desks on his word).\ndesk-2 UPLIFT V3 60 x 30 bamboo, right wall, rot 90, x 76-106, y 6-66: against the heater the same way. The job station · fits.\nFree wall: the left wall from the 80\" desk's end to the wardrobe's landing (y 86-116), where he sits on his stool to face the TV; the right wall from the 60\" desk's end to the door's landing (y 66-122, 56\"), the TV's (j, k; F-65).\nlamp-1 TÅGARP and plant-1 FEJKA: the bottom-left corner, left of the wardrobe's landing; art-1 PJÄTTERYD (top) above them. lamp-2 RÖDFLIK (top) on the 60\" desk's window end; lamp-3 RÖDFLIK (top) on the 80\" desk's window-end front corner.\nUnder the desks and in the wardrobe (extras): both ALEX 19 5/8 under the 80\", both HELMERs under the 60\", both tall ALEXes in the wardrobe.\nThe way in: the door's landing (x 70-106, y 122-152), west across the wardrobe's, up the 46\" aisle between the desks (F-30). Rugless (F-66). Kid safety (F-21): window stops; the casters locked. Cords and paper stay off the heater, which the desks now touch (F-33).",
   "placements": [
     {
       "id": "desk-1",
       "itemId": "other-UPL960-bamboo-80x30",
       "x": 0,
-      "y": 36,
+      "y": 6,
       "rotation": 270,
       "layer": "floor",
-      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall (x 0-30, y 36-116): the personal run, three 32\" screens, the outer two angled (Andrew, 2026-11-26: it fits them \"just right\"); its south end on the wardrobe landing's line (assumed-position:closet)"
+      "note": "UPLIFT V3 80x30 bamboo, as built on the left wall against the heater (x 0-30, y 6-86): its wheels touch the heater, so its top reaches over it a little; drawn from the heater's drawn face (heater-depth-assumed). The personal run, three 32\" screens, the outer two angled"
     },
     {
       "id": "desk-2",
       "itemId": "other-UPL960-bamboo-60x30",
       "x": 76,
-      "y": 12,
+      "y": 6,
       "rotation": 90,
       "layer": "floor",
-      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall (x 76-106, y 12-72): the job station, the laptop on the ELLOVEN beside one 32\" monitor; F-33 6\" from the heater's drawn face (heater-depth-assumed)"
+      "note": "UPLIFT V3 60x30 bamboo, as built on the right wall against the heater (x 76-106, y 6-66): its wheels touch the heater; drawn from the heater's drawn face (heater-depth-assumed). The job station"
     },
     {
       "id": "lamp-1",
@@ -45,7 +45,7 @@
       "id": "lamp-2",
       "itemId": "ikea-40584057",
       "x": 98,
-      "y": 13,
+      "y": 7,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 60\" desk's window end"
@@ -54,7 +54,7 @@
       "id": "lamp-3",
       "itemId": "ikea-40584057",
       "x": 23,
-      "y": 37,
+      "y": 7,
       "rotation": 0,
       "layer": "top",
       "note": "RÖDFLIK on the 80\" desk's window-end front corner"
