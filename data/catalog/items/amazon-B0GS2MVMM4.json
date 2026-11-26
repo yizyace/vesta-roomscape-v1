@@ -1,0 +1,41 @@
+{
+  "id": "amazon-B0GS2MVMM4",
+  "vendor": "amazon",
+  "url": "https://www.amazon.com/dp/B0GS2MVMM4",
+  "name": "Samsung 55-Inch Class S85H Series, OLED, 4K, Smart TV, 2026 Model",
+  "brand": "Samsung",
+  "category": "tv",
+  "tags": [
+    "office",
+    "tv"
+  ],
+  "rooms": [
+    "back-bedroom"
+  ],
+  "status": "shortlisted",
+  "price": {
+    "amount": 797.99,
+    "currency": "USD",
+    "asOf": "2026-11-26"
+  },
+  "dimensions": {
+    "w": 48.3,
+    "d": 9.3,
+    "h": 30.1,
+    "raw": "Item Dimensions D x W x H: 9.3\"D x 48.3\"W x 30.1\"H; Diagonal Screen Size: 54.6 inches; Screen Size Without Stand: 27.8 inches; Stand Footprint Width: 35.3 inches; Stand Footprint Depth: 9.1 inches; Stand Footprint Height: 0.8 inches; Item Weight: 29.5 pounds; Item Weight Without Stand: 28.7 pounds; Stand Type: Center Pedestal; VESA Mount Standard: 300 x 200 mm; Refresh Rate: 120 hertz; Variable Refresh Rate: NVIDIA G-SYNC, AMD FreeSync Premium; Maximum Display Brightness: 1200 nit; HDR Format: HDR10+ Advanced, HDR10+ Adaptive; Screen Finish: Glossy; HDMI 4 Specification: 4K@120Hz Gaming; Total Number of HDMI Ports: 4; Model Number: QN55S85HAEXZA",
+    "source": "Amazon's Product information rows (#prodDetails), read in Chrome 2026-11-26, mapped by letter (D -> d, W -> w, H -> h), on its stand; 'Screen Size Without Stand 27.8 inches' is read as the height without the stand, the page's label being unclear"
+  },
+  "images": [
+    {
+      "file": "amazon-B0GS2MVMM4-1.jpg",
+      "sourceUrl": "https://m.media-amazon.com/images/I/818JZQW4xWL._AC_SL1500_.jpg",
+      "caption": "main"
+    }
+  ],
+  "notes": "IN HIS AMAZON CART, 2026-11-26, the size in question (Andrew: \"should I just get the 55 for 100 more????\", then \"so convince me - 55 vs 48, $100 difference\"); the pick is the 48\" (amazon-B0GS328KP1). Against it in the office: 48.3\" wide, over the 46\" aisle between the desks, so it rolls sideways there; at the window end 2.4\" a side between the job desk and the ALEX, or 76\" across with the ALEX rolled away (every piece there rolls, Andrew, 2026-11-26); about 40 degrees of view at 5 1/2 ft (66\", F-37's 1.2 times), against the 48\"'s at 4 3/4 ft. SOLD BY P.C. RICHARD & SON, not Amazon: \"Shipper / Seller P.C. Richard & Son\", \"You will be contacted by carrier to arrange a specific date. FREE delivery December 2 - 3.\", so its returns are the seller's, not Amazon's. Price: $797.99, \"90-day low price\", -39% from a $1,297.99 list; 4.4 stars (75, the listing shared with the 48\"). Its weight without the stand, 28.7 lb, is within 1.6 lb of the 48\"'s. Its page claims 1,200 nits; the 48\"'s page gives no brightness figure, so the two are not compared on it. Model QN55S85HAEXZA, Graphite Black, bezel Silver; ASIN B0GS2MVMM4. Diagonal: 55\" (class; the page's diagonal row says 54.6\"). Flags: none. rooms: back-bedroom, from the brief.",
+  "captured": {
+    "date": "2026-11-26",
+    "by": "claude",
+    "method": "chrome"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "room": "back-bedroom",
+  "variant": "k",
+  "name": "Gaming TV: the S85H 55\" on its rolling stand at the window end, A's desks and storage, his stool for the chairs",
+  "updatedAt": "2026-11-26T15:35:11.682Z",
+  "notes": "Gaming TV, 55\": as A (Andrew's UPLIFT pair, his IKEA storage, the chair bed), plus the office's gaming TV on its rolling stand (F-65, 2026-11-26), and without the two FLINTANs: Andrew works and plays on a wobbly stool with no back, not a chair (2026-11-26), and the stool is not in the catalog. tvcart-1 Perlegear PGTVMC05-1 (amazon-B08YN9BW51), floor, rot 0, x 41.88-71.22, y 12-35.14: the window end of the aisle between the desks, its back on the heater line (F-33: 6\" from the drawn face, heater-depth-assumed); parked in front of the window and taller than the sill (F-38: under-window, sill-unmeasured, assumed-position:window), accepted in F-65 since it rolls and the office has no other free floor. The PS5 and the Switch 2 dock ride on its 20 lb tray set low (F-21: harder to tip), a surge protector on its pole takes the TV and both consoles, and its one cord goes to the wall, so one plug moves it, as with the desks. Lock the wheels when it is parked. tv-1 Samsung S85H 55\" (amazon-B0GS2MVMM4), top, rot 0, x 32.4-80.7, y 18-27.3: on the cart's VESA 300 x 200 plate (39.37\" to 59.06\" high), screen facing the door, the window behind it. In plan it is 2.4\" from the job desk's front edge and 2.4\" from the ALEX; the screen hangs above the ALEX (29 7/8\" tall) and clears the job desk unless that desk is raised past the screen's lower edge. Every IKEA piece here rolls or fits under a desk or in the wardrobe (Andrew, 2026-11-26), so rolling the ALEX away opens the window end to 76\". Viewing (F-37): from his stool in the aisle about 57\" from the screen, about 45 degrees of view (about 66\" back gives the 48\"'s 40 degrees), beside the chair bed, where the aisle is 42.9\" wide. Rolled anywhere else, the cart goes sideways down the 46\" aisle and through the door, 23.14\" deep. Rugless, as A (F-66): the two bamboo chair mats stay. Everything else, its clearances and its flags are A's (see A's notes). Not bought (F-10): the TV, the cart and the surge protector are candidates or in his cart.",
+  "placements": [
+    {
+      "id": "desk-1",
+      "itemId": "other-UPL960-bamboo-80x30",
+      "x": 76,
+      "y": 36,
+      "rotation": 90,
+      "layer": "floor",
+      "note": "UPLIFT V3 80x30 bamboo, the personal run (x 76-106, y 36-116): three 32\" screens on their own stands, the outer two angled in about 30 degrees (about 76.5\", F-62 as revised 2026-11-16), cables through its two grommets, so it stands flush to the wall; its south end on the wardrobe landing's line and 6\" above the door's (assumed-position:closet, assumed-position:door)"
+    },
+    {
+      "id": "desk-2",
+      "itemId": "other-UPL960-bamboo-60x30",
+      "x": 0,
+      "y": 12,
+      "rotation": 270,
+      "layer": "floor",
+      "note": "UPLIFT V3 60x30 bamboo, the job station (x 0-30, y 12-72): laptop on the ELLOVEN and one 32\" monitor, 13.5\" to spare (F-62); F-33 6\" from the heater's drawn face (heater-depth-assumed); its window end 12\" from the window wall, so the window gets stops"
+    },
+    {
+      "id": "chairbed-1",
+      "itemId": "ikea-10620373",
+      "x": 0,
+      "y": 73,
+      "rotation": 270,
+      "layer": "floor",
+      "note": "F-62 small daybed, x 0-33.1, y 73-104.5: 1\" below the job desk, 11.5\" above the wardrobe's landing (assumed-position:closet); opens to x 79.9, its last 3.9\" under desk-1 between the desk's feet when its frame is set 63\" or wider (Specs: 41.3-72.2\"); desk-1 stays raised and unplugged while a guest sleeps"
+    },
+    {
+      "id": "lamp-1",
+      "itemId": "ikea-70486395",
+      "x": 0.5,
+      "y": 142,
+      "rotation": 0,
+      "layer": "floor",
+      "note": "TÅGARP uplighter in the bottom-left corner, left of the wardrobe's landing (assumed-position:closet)"
+    },
+    {
+      "id": "plant-1",
+      "itemId": "ikea-10615244",
+      "x": 1,
+      "y": 117,
+      "rotation": 0,
+      "layer": "floor",
+      "note": "FEJKA left of the wardrobe's landing (assumed-position:closet)"
+    },
+    {
+      "id": "lamp-2",
+      "itemId": "ikea-40584057",
+      "x": 2,
+      "y": 13,
+      "rotation": 0,
+      "layer": "top",
+      "note": "RÖDFLIK on the job desk's window end"
+    },
+    {
+      "id": "lamp-3",
+      "itemId": "ikea-40584057",
+      "x": 77,
+      "y": 38,
+      "rotation": 0,
+      "layer": "top",
+      "note": "RÖDFLIK on the run's window-end front corner, in front of the angled end screen"
+    },
+    {
+      "id": "storage-2",
+      "itemId": "ikea-79047429",
+      "x": 0,
+      "y": 18.375,
+      "rotation": 270,
+      "layer": "top",
+      "note": "BESTÅ cabinet hung above the job desk, centered on it (y 18.4-65.6), underside about 75\" up (the UPLIFT on its casters rises to 51.2\"), two suspension rails (F-63)"
+    },
+    {
+      "id": "art-1",
+      "itemId": "ikea-40602018",
+      "x": 0,
+      "y": 77.75,
+      "rotation": 270,
+      "layer": "top",
+      "note": "one PJÄTTERYD canvas centered over the chair bed (y 77.75-99.75); the other two hang one above the other over the plant, since a row of three would run over the job desk's south end in its rising path"
+    },
+    {
+      "id": "rug-2",
+      "itemId": "amazon-B0D6W7NST9",
+      "x": 29,
+      "y": 17,
+      "rotation": 0,
+      "layer": "rug",
+      "note": "Anji Mountain bamboo chair mat 48 x 36\" across the aisle under chair-2 (x 29-77, y 17-53), 1\" under each desk's front edge; wipeable and plastic-free (F-66)"
+    },
+    {
+      "id": "rug-3",
+      "itemId": "amazon-B0D6W7NST9",
+      "x": 40,
+      "y": 54,
+      "rotation": 90,
+      "layer": "rug",
+      "note": "a second 48 x 36\" bamboo mat along the aisle under chair-1 (x 40-76, y 54-102): the aisle beside the chair bed is 42.9\", too narrow for a's 60 x 48 without running under the bed's front"
+    },
+    {
+      "id": "storage-3",
+      "itemId": "ikea-69582680",
+      "x": 83.125,
+      "y": 21.875,
+      "rotation": 90,
+      "layer": "floor",
+      "note": "ALEX 14 1/8x29 7/8 on casters, one of his two (ordered 2026-11-16): the run's window end against the right wall (x 83.1-106, y 21.9-36), flush with the desk's end, drawers to the aisle; F-33 15.9\" from the heater's drawn face; F-32 23 1/8\" to the job chair's back corner (tight:23.1); anchored to the right wall (F-21, anchor-required)"
+    },
+    {
+      "id": "storage-4",
+      "itemId": "ikea-00619902",
+      "x": 0,
+      "y": 104.75,
+      "rotation": 270,
+      "layer": "floor",
+      "note": "HELMER on casters, one of his two (ordered 2026-11-16): the left wall between the chair bed and the wardrobe's landing (x 0-17.4, y 104.75-115.75, 1/4\" from each), drawers to the room; F-32 24\" clear in front; the guest's nightstand when the bed is open (assumed-position:closet)"
+    },
+    {
+      "id": "tvcart-1",
+      "itemId": "amazon-B08YN9BW51",
+      "x": 41.88,
+      "y": 12,
+      "rotation": 0,
+      "layer": "floor",
+      "note": "Perlegear PGTVMC05-1 rolling stand, parked at the window end of the aisle (x 41.88-71.22, y 12-35.14): its back 6\" off the heater's drawn face (F-33, heater-depth-assumed), in front of the window and taller than its sill (F-38: under-window, sill-unmeasured, assumed-position:window; accepted in F-65), the PS5 and the Switch 2 dock on its tray set low, a surge protector on its pole for the one plug; wheels locked when parked (F-21)"
+    },
+    {
+      "id": "tv-1",
+      "itemId": "amazon-B0GS2MVMM4",
+      "x": 32.4,
+      "y": 18,
+      "rotation": 0,
+      "layer": "top",
+      "note": "Samsung S85H 55\" on the cart's VESA 300 x 200 plate, screen facing the door (x 32.4-80.7): the window behind it, so it never reflects in the screen; 2.4\" from the job desk's front edge and 2.4\" from the ALEX in plan, though the screen hangs above both (the ALEX is 29 7/8\" tall); played from his stool about 57\" back (F-37), about 45 degrees of view; about 66\" back for 40"
+    }
+  ],
+  "extras": [
+    {
+      "itemId": "amazon-B0CR5VT3KZ",
+      "qty": 1,
+      "note": "LAMIT Taupe light-filtering, one pack (2 x 52\" panels, 1.49x the 70\" rod already in place), 54\" long on grommets: they end at the sill (F-43, F-33); ordered 2026-11-08"
+    },
+    {
+      "itemId": "ikea-50474770",
+      "qty": 1,
+      "note": "ELLOVEN stand with drawer on the job desk: raises the job laptop beside the 32\" monitor"
+    },
+    {
+      "itemId": "ikea-10632465",
+      "qty": 1,
+      "note": "ÄNGSLILJA twin duvet cover and pillowcase, pale gray-green, for the guest"
+    },
+    {
+      "itemId": "ikea-40457078",
+      "qty": 1,
+      "note": "SÄFFEROT twin duvet insert"
+    },
+    {
+      "itemId": "ikea-90460380",
+      "qty": 1,
+      "note": "LAPPTÅTEL standard pillow"
+    },
+    {
+      "itemId": "ikea-50570955",
+      "qty": 1,
+      "note": "VALLKRASSING gray-green cushion cover, the chair bed's daytime cushion"
+    },
+    {
+      "itemId": "ikea-60262188",
+      "qty": 1,
+      "note": "FJÄDRAR 20x20 insert for it"
+    },
+    {
+      "itemId": "ikea-20570928",
+      "qty": 1,
+      "note": "VALLKRASSING off-white throw over the chair bed"
+    },
+    {
+      "itemId": "ikea-70488318",
+      "qty": 2,
+      "note": "BESTÅ suspension rails for the hung cabinet, fixed into studs"
+    },
+    {
+      "itemId": "ikea-09582664",
+      "qty": 2,
+      "note": "ALEX 14 1/8x19 5/8 on casters, both: under the 80\" desk, one each side of the chair, against the wall (y 47.5-61.6 and 90.4-104.5); 19 5/8\" tall, so under the desk at every height; the frame at 63\" or wider (the chair bed's need) leaves each its 14 1/8\" between a leg and the chair: check when assembling"
+    },
+    {
+      "itemId": "ikea-00619902",
+      "qty": 1,
+      "note": "the other HELMER: under the job desk's south end beside its chair (y 49-72, before the leg); 25 5/8\" tall, so it stays under while the desk's top is above about 27\" (its lowest is 25.1\")"
+    },
+    {
+      "itemId": "ikea-69582680",
+      "qty": 1,
+      "note": "the other tall ALEX: in the wardrobe, beside the KALLAX on its back wall (58\" of its 68\")"
+    }
+  ]
+}

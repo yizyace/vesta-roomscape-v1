@@ -13,7 +13,7 @@
   "rooms": [
     "back-bedroom"
   ],
-  "status": "candidate",
+  "status": "shortlisted",
   "price": {
     "amount": 123.48,
     "currency": "USD",
@@ -32,7 +32,7 @@
       "caption": "main"
     }
   ],
-  "notes": "THE PICK, 2026-11-26, for the office's gaming TV (F-65); it was in his Saved for later before this brief. Why: its AV tray holds 20 lb and sets as low as 11.81\", so the PS5 and the Switch 2 dock ride near the floor and the cart is harder for Maddie to tip (F-21); the TV plate runs 39.37\" to 59.06\" for his stool; lockable wheels; 23.14\" deep, so it rolls sideways through a door (the doors are unmeasured, drawn 30\"). The page names no outlet: one plug comes from a surge protector strapped to the pole, the TV, the PS5 and the dock in it and its one cord to the wall. No tilt on the page (Movement Type: Rotate). Price: $123.48, -27% from a $169.99 list; Sold by Bestergo Direct; FREE delivery Saturday, November 28; 4.7 stars (2,458); #7 in AV Carts & Stands. The size chooser's other carts: for 30-80 Inch TVs $259.99, for 32-80 Inch TVs $269.99, for 32-86 Inch TVs $209.99. Fit: office, the window end of the aisle between the desks, x about 38 to 67 and y 12 to 35, its back 6\" off the heater's drawn face (F-33, heater-depth-assumed), screen facing the door, so the window is behind the screen; parked there it stands in front of the window and taller than its sill (F-38: under-window, sill-unmeasured, assumed-position:window), accepted in F-65 since it rolls and the office has no other free floor; lock the wheels whenever it is parked (F-21). Not yet bought (F-10). Flags: none on the item. rooms: back-bedroom, from the brief.",
+  "notes": "SHORTLISTED 2026-11-26: in his Amazon cart (Andrew: \"where is link to stand? theone I added to cart?\"). THE PICK, 2026-11-26, for the office's gaming TV (F-65); it was in his Saved for later before this brief. Why: its AV tray holds 20 lb and sets as low as 11.81\", so the PS5 and the Switch 2 dock ride near the floor and the cart is harder for Maddie to tip (F-21); the TV plate runs 39.37\" to 59.06\" for his stool; lockable wheels; 23.14\" deep, so it rolls sideways through a door (the doors are unmeasured, drawn 30\"). The page names no outlet: one plug comes from a surge protector strapped to the pole, the TV, the PS5 and the dock in it and its one cord to the wall. No tilt on the page (Movement Type: Rotate). Price: $123.48, -27% from a $169.99 list; Sold by Bestergo Direct; FREE delivery Saturday, November 28; 4.7 stars (2,458); #7 in AV Carts & Stands. The size chooser's other carts: for 30-80 Inch TVs $259.99, for 32-80 Inch TVs $269.99, for 32-86 Inch TVs $209.99. Fit: office, the window end of the aisle between the desks, x about 38 to 67 and y 12 to 35, its back 6\" off the heater's drawn face (F-33, heater-depth-assumed), screen facing the door, so the window is behind the screen; parked there it stands in front of the window and taller than its sill (F-38: under-window, sill-unmeasured, assumed-position:window), accepted in F-65 since it rolls and the office has no other free floor; lock the wheels whenever it is parked (F-21). Not yet bought (F-10). Flags: none on the item. rooms: back-bedroom, from the brief.",
   "captured": {
     "date": "2026-11-26",
     "by": "claude",
