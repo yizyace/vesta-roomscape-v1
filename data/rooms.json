@@ -358,8 +358,8 @@
           "type": "closet",
           "wall": "bottom",
           "anchor": "end",
-          "at": 10,
-          "length": 68,
+          "at": 24,
+          "length": 46,
           "depth": 38,
           "doors": "double",
           "swing": "in",
@@ -368,18 +368,19 @@
             "depth"
           ],
           "label": "wardrobe",
-          "note": "set into the bottom wall toward the left; double doors swing into the room; about 38\" deep (Andrew, 2026-11-16: \"some in the wardrobe has about 38\" depth\"), where the sketch of 2026-10-22 wrote 22\""
+          "note": "its front is 46\", two 23\" doors that swing into the room (Andrew, 2026-11-26: \"one door is only 23 inches ... the entry of the doorway wardrobe is 2x the length of one door\"); the inside is recessed and wider, the sketch's 68\"; about 38\" deep (Andrew, 2026-11-16). `at` puts its left door in line with the 80\" desk, as his 51\" from the desk to the open door implies; not taped"
         },
         {
           "type": "door",
           "wall": "right",
-          "anchor": "end",
-          "at": 0,
-          "length": 30,
+          "at": 101,
+          "length": 32,
           "swing": "in",
-          "hinge": "end",
-          "measured": [],
-          "note": "swing drawn at the bottom-right corner opening into the room; the sketch doesn't say whether the door is in the right wall or the bottom wall; width not measured"
+          "hinge": "start",
+          "measured": [
+            "length"
+          ],
+          "note": "32\" wide (Andrew, 2026-11-26: \"the dooritself is 32\" wide\"). Open, it stands 41\" from the 60\" desk's south end (Andrew, 2026-11-26: \"from the end of the short desk to the door (when it's open), weonly have 41 inches\"), so it is hinged at its top end, toward the desk; `at` is that 41\" plus the desk's 60\" from the window wall, the desk's top reaching over the heater (its wheels touch it), not taped from the corner"
         }
       ],
       "notes": [
